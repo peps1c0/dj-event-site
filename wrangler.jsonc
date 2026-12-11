@@ -1,7 +1,8 @@
 {
-  "name": "dj-event-site",
+  "name": "akibasandbox",
   "compatibility_date": "2026-12-11",
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "not_found_handling": "404-page"
   }
 }
